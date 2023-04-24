@@ -7,7 +7,7 @@
 |5|What is the frequency with which the number changes to next number?|1-2 sec|Constraint|
 |6|Is the user required to give input?|yes|Function|
 |7|What is the size of each display unit(each number)?|6X4 cm|Constraint|
-|8|What is the mode of output?|Yes|Function|
+|8|Should it have a beep at the completion of task?|Yes|Function|
 |9|What is range of count?|0-9|Constraint|
 |10|What is the colour of the outer body of the design?|Black|Objective|
 |11|Whats is the colour of the display(numbers)?|yellow|Objective|
