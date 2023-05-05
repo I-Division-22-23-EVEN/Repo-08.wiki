@@ -1,4 +1,4 @@
-# Team Information
+# TEAM INFORMATION
 |Sl.No|Name|Roll No|Email ID|
 |-----|----|-------|--------|
 |1|Somashekhar M. Kinagi|911|01fe22bcs063@kletech.ac.in|
